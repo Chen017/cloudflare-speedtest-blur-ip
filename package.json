@@ -1,0 +1,13 @@
+{
+  "name": "cloudflare-speedtest-blur-ip",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A userscript that blurs IP addresses on Cloudflare Speed Test",
+  "scripts": {
+    "test": "node tests/browser.test.cjs",
+    "test:live": "node tests/browser.test.cjs --live"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
